@@ -34,6 +34,7 @@ Enhanced terminal
 * OSX: [iTerm2](https://www.iterm2.com/)
 * Linux: [terminator](http://gnometerminator.blogspot.com/p/introduction.html)
 * Windows: [cygwin](https://www.cygwin.com/)
+* All: [Zshell](http://www.zsh.org/)
 
 Non-Safari web browser
 * OSX: [firefox](http://firefox.com/) or [chrome](https://www.google.com/chrome/)
