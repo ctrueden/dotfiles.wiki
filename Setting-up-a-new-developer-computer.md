@@ -80,3 +80,8 @@ or:
 * [create a new key and link with GitHub](https://help.github.com/articles/generating-ssh-keys/)
 * [create a SSH config file](http://nerderati.com/2011/03/17/simplify-your-life-with-an-ssh-config-file/) for the LOCI servers.
 * Copy these files to a private DropBox folder for future use
+
+Set Eclipse conveniences:
+* Add `~/code/imagej/imagej/config` [clean-up](http://help.eclipse.org/mars/index.jsp?topic=%2Forg.eclipse.jdt.doc.user%2Freference%2Fpreferences%2Fjava%2Fcodestyle%2Fref-preferences-cleanup.htm) and [formatter](http://help.eclipse.org/mars/index.jsp?topic=%2Forg.eclipse.jdt.doc.user%2Freference%2Fpreferences%2Fjava%2Fcodestyle%2Fref-preferences-formatter.htm) preferences
+* Show [whitespace](http://help.eclipse.org/mars/index.jsp?topic=%2Forg.eclipse.platform.doc.user%2Freference%2Fref-texteditorprefs.htm) - typically just trailing space, ideographic space and tabs.
+* Set [`Top Level Elements > Working Sets`](http://help.eclipse.org/mars/index.jsp?topic=%2Forg.eclipse.jdt.doc.user%2Freference%2Fviews%2Fref-view-package-explorer.htm) and create some basic working sets (e.g., `ImageJ`, `Fiji`, `SciJava`, `SCIFIO`)
