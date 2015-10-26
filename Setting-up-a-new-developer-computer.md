@@ -54,6 +54,7 @@ There are also many useful Eclipse plugins
 ## Set up web accounts
 * [GitHub](https://github.com/)
 * [ImageJ wiki](http://imagej.net/Welcome)
+* Log in to [Gitter](https://gitter.im/)
 
 ## Final steps
 Clone dotfiles
