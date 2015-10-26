@@ -4,7 +4,7 @@ These steps are intended to accompany this dotfiles repo for setting up a new de
 
 The first thing you should do is install a package manager if your OS does not provide it:
 * OSX: [homebrew](http://brew.sh/)
-* Windows: [apt-cyg](https://github.com/transcode-open/apt-cyg)
+* Windows: [apt-cyg](https://github.com/transcode-open/apt-cyg), [chocolatey](https://chocolatey.org/)
 
 * Linux: Aptitude (pre-installed)
 
