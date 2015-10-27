@@ -63,6 +63,7 @@ Clone dotfiles
 1. `mkdir ~/code`
 1. `cd ~/code/`
 1. `git clone https://github.com/ctrueden/dotfiles.git`
+1. `git clone https://github.com/ctrueden/ctr-scripts.git`
 1. `sh dotfiles/config-links.sh`
 
 Clone code
