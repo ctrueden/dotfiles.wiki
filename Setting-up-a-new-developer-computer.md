@@ -26,6 +26,7 @@ There are many additional useful programs you can install to increase productivi
 
 Clipboard manager
 * OSX: [ClipMenu](http://www.clipmenu.com/)
+* Linux: [CopyQ](http://sourceforge.net/projects/copyq/)
 
 Background hider (great for screenshots)
 * OSX: [Isolator](http://willmore.eu/software/isolator/)
