@@ -31,6 +31,9 @@ Clipboard manager
 Background hider (great for screenshots)
 * OSX: [Isolator](http://willmore.eu/software/isolator/)
 
+Screen magnifier (great for presentations)
+* Linux: [Virtual Magnifying Glass](http://magnifier.sourceforge.net/)
+
 Enhanced terminal
 * OSX: [iTerm2](https://www.iterm2.com/)
 * Linux: [terminator](http://gnometerminator.blogspot.com/p/introduction.html)
